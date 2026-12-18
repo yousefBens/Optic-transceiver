@@ -7,7 +7,7 @@
 #include <stm32_ll_rcc.h>
 #include <stm32_ll_tim.h>
 
-#define HALF_BIT_US 3U
+#define HALF_BIT_US 8U
 #define GAP_HALFS   4U
 #define DATA_NODE   DT_PATH(zephyr_user)
 #define TIMER_NODE  DT_NODELABEL(t_bit)
