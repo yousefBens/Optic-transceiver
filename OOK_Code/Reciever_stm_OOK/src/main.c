@@ -7,7 +7,7 @@
 #include <stm32_ll_gpio.h>
 #include <stm32_ll_tim.h>
 
-#define BIT_US          16U
+#define BIT_US          16U // bit
 #define GAP_BITS        16U
 #define GAP_MIN_BITS    12U
 #define ACQUISITION_MS  60000U
